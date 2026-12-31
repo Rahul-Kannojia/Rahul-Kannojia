@@ -54,7 +54,5 @@ I combine **~3 years of backend engineering** (Java, Spring Boot, REST APIs, SQL
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rahul-Kannojia&show_icons=true&bg_color=0D1B2E&title_color=4FD1E8&icon_color=E8C684&text_color=F5F7FA&border_color=1B3252" alt="Rahul's GitHub Stats" height="165"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul-Kannojia&layout=compact&bg_color=0D1B2E&title_color=4FD1E8&text_color=F5F7FA&border_color=1B3252" alt="Top Languages" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=Rahul-Kannojia&background=0D1B2E&border=1B3252&stroke=1B3252&ring=4FD1E8&fire=E8C684&currStreakLabel=4FD1E8&sideLabels=F5F7FA&currStreakNum=F5F7FA&sideNums=F5F7FA&dates=F5F7FA" alt="Rahul's GitHub Streak"/>
 </p>
