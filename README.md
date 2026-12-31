@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/Rahul-Kannojia/Rahul-Kannojia/blob/main/banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Rahul-Kannojia/Rahul-Kannojia/main/banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p>
 <!-- <p align="center"><img src="./banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p> -->
 
 <h1 align="center">Hi, I'm Rahul Kannojia 👋</h1>
