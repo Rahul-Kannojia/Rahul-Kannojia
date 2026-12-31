@@ -53,6 +53,3 @@ I combine **~3 years of backend engineering** (Java, Spring Boot, REST APIs, SQL
 
 ---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Rahul-Kannojia&background=0D1B2E&border=1B3252&stroke=1B3252&ring=4FD1E8&fire=E8C684&currStreakLabel=4FD1E8&sideLabels=F5F7FA&currStreakNum=F5F7FA&sideNums=F5F7FA&dates=F5F7FA" alt="Rahul's GitHub Streak"/>
-</p>
