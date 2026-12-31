@@ -1,7 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Rahul-Kannojia/Rahul-Kannojia/main/banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p>
 <!-- <p align="center"><img src="./banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p> -->
 
-<h1 align="center">Hi, I'm Rahul Kannojia 👋</h1>
+<h1 align="center">Hi, I'm Rahul Kannojia</h1>
 <h3 align="center">Applied AI, Machine Learning & Data Science Engineer &nbsp;|&nbsp; ~3 Yrs Backend Engineering</h3>
 
 <p align="center">
