@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p>
+<p align="center"><img src="./banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/> </p>
 <!-- <p align="center"><img src="./banner.png" alt="Rahul Kannojia - Applied AI/ML & Data Science Engineer" width="100%"/></p> -->
 
 <h1 align="center">Hi, I'm Rahul Kannojia 👋</h1>
