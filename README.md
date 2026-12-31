@@ -37,14 +37,24 @@ I combine **~3 years of backend engineering** (Java, Spring Boot, REST APIs, SQL
 
 | Project | Stack | Key Highlights & Outcomes | Links |
 | :--- | :--- | :--- | :--- |
-| **Dynamic Website RAG Q&A App** | Python, LangChain, FAISS, Hugging Face, Groq, LangSmith, Docker | End-to-end multi-URL Q&A with **~16ms FAISS retrieval**, **~0.46s Groq inference**, `temperature=0` grounding, source citations & LangSmith tracing. | [GitHub](#) · [Live Demo](#) |
-| **Customer Transaction Prediction** | Python, XGBoost, LightGBM, Scikit-learn | Blended ensemble for imbalanced data prioritizing recall — **0.88 test ROC-AUC**, **90% accuracy**. | [GitHub](#) · [Live Demo](#) |
-| **Home Loan Default — Risk Mgmt** | Python, Pandas, Scikit-learn | Classification for **~11:1 class imbalance** tuned toward recall to cut false negatives — **0.77 test ROC-AUC**, **82% accuracy**. | [GitHub](#) |
-| **Rice Leaf Disease Detection (CNN)** | Python, TensorFlow, Keras, PyTorch | Multi-class CNN for image-based disease classification — **85% recall for Leaf Smut**. | [GitHub](#) |
-| **House Price Prediction** | Python, Pandas, Scikit-learn | Advanced regression pipeline with EDA, outlier/skew handling, feature selection & tuning — **~90% R²**. | [GitHub](#) |
+| **Dynamic Website RAG Q&A App** | Python, LangChain, FAISS, Hugging Face, Groq, LangSmith, Docker | End-to-end multi-URL Q&A with **~16ms FAISS retrieval**, **~0.46s Groq inference**, `temperature=0` grounding, source citations & LangSmith tracing. | [GitHub](https://github.com/Rahul-Kannojia/dynamic-website-rag-qa) · [Live Demo](https://dynamic-website-rag-app.streamlit.app/) |
+| **Customer Transaction Prediction** | Python, XGBoost, LightGBM, Scikit-learn | Blended ensemble for imbalanced data prioritizing recall — **0.88 test ROC-AUC**, **90% accuracy**. | [GitHub](https://github.com/Rahul-Kannojia/Customer-Transaction-Prediction) · [Live Demo](https://customer-transaction-prediction-rk.streamlit.app/) |
+| **Home Loan Default — Risk Mgmt** | Python, Pandas, Scikit-learn | Classification for **~11:1 class imbalance** tuned toward recall to cut false negatives — **0.77 test ROC-AUC**, **82% accuracy**. | [GitHub](https://github.com/Rahul-Kannojia/Home-Loan-Default-Risk-Management) |
+| **Rice Leaf Disease Detection (CNN)** | Python, TensorFlow, Keras, PyTorch | Multi-class CNN for image-based disease classification — **85% recall for Leaf Smut**. | [GitHub](https://github.com/Rahul-Kannojia/Rice-Leaf-Disease-Using-CNN) |
+| **House Price Prediction** | Python, Pandas, Scikit-learn | Advanced regression pipeline with EDA, outlier/skew handling, feature selection & tuning — **~90% R²**. | [GitHub](https://github.com/Rahul-Kannojia/House-Price-Prediction-Advance-Regression) |
 
 ---
 
 ### Experience Snapshot
 - **Data Science Consultant (Intern) | Rubixe** *(Oct 2025 – Apr 2026)* — End-to-end Telecom Customer Churn pipeline (5-model benchmarking, tuning); used IV & ROC-AUC to expose near-random signal masked by an 82% imbalanced accuracy.
-- **Senior Software Engineer | InfoVision Labs** *(Aug 2024 – Feb 2025)* — Java, Spring MVC, MyBatis & SQL/PLSQL workflows for Avaya One Source Renewals quoting
+- **Senior Software Engineer | InfoVision Labs** *(Aug 2024 – Feb 2025)* — Java, Spring MVC, MyBatis & SQL/PLSQL workflows for Avaya One Source Renewals quoting and contract conversion.
+- **Software Engineer | Trinity Mobility** *(Aug 2022 – Jul 2023)* — Smart City SOP modules & REST APIs (Java, Spring Boot, Activiti BPM, JPA/Hibernate, PL/SQL).
+- **Developer | ABM Knowledgeware Ltd.** *(Mar 2021 – Apr 2022)* — Municipal citizen-service portals contributing to **20% lower effort**, **30% higher engagement**, and **25% faster processing**.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rahul-Kannojia&show_icons=true&bg_color=0D1B2E&title_color=4FD1E8&icon_color=E8C684&text_color=F5F7FA&border_color=1B3252" alt="Rahul's GitHub Stats" height="165"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul-Kannojia&layout=compact&bg_color=0D1B2E&title_color=4FD1E8&text_color=F5F7FA&border_color=1B3252" alt="Top Languages" height="165"/>
+</p>
